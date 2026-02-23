@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.claude/
+.git/
+.gitignore
+README.md
+cron.log
